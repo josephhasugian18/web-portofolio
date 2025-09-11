@@ -8,7 +8,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
-
+    @layer utilities {
     @keyframes fadeUp {
       0% { opacity: 0; transform: translateY(40px); }
       100% { opacity: 1; transform: translateY(0); }
@@ -16,16 +16,20 @@
     .animate-fadeUp { animation: fadeUp 1s ease-out forwards; }
 
     @keyframes typing {
-      from { width: 0; }
-      to { width: 100%; }
+      from { width: 0 }
+      to { width: 22ch }
     }
-    @keyframes blink { 50% { border-color: transparent; } }
+    @keyframes blink {
+      50% { border-color: transparent }
+    }
+
     .typing-effect {
       display: inline-block;
       overflow: hidden;
       white-space: nowrap;
       border-right: 3px solid goldenrod;
-      animation: typing 4s steps(30, end) forwards, blink 0.75s step-end infinite;
+      width: 0;
+      animation: typing 4s steps(26, end) forwards, blink 0.75s step-end infinite;
     }
 
     @keyframes fadeIn {
@@ -36,35 +40,29 @@
 
     table, th, td { border: 2px solid black; }
     th, td { text-align: center; }
+  }
   </style>
 </head>
 <body class="font-sans bg-white scroll-smooth">
 
   <!-- Navbar -->
-<div class="flex items-center justify-between p-4 px-8 fixed top-0 left-0 w-full z-10">
-  <div>
-    <img src="Logo.png" alt="Logo" class="h-12 w-auto">
+<div class="flex flex-col md:flex-row md:items-center md:justify-between p-4 px-6 fixed top-0 left-0 w-full z-20 bg-transparent">
+
+  <div class="flex justify-between items-center w-full md:w-auto">
+    <img src="Logo.png" alt="Logo" class="h-10 w-auto">
   </div>
-  <div class="flex items-center gap-8 text-yellow-600 text-lg font-semibold">
 
-    <a href="#" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hover:text-white transition duration-300">HOME</a>
-    <a href="#about" class="hover:text-white transition duration-300">ABOUT</a>
-    <a href="#project" class="hover:text-white transition duration-300">PROJECTS</a>
-    <a href="#contact" class="hover:text-white transition duration-300">CONTACT</a>
+  <div class="flex flex-wrap items-center justify-center gap-4 text-yellow-600 text-sm md:text-lg font-semibold mt-2 md:mt-0">
+    <a href="#" onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hover:text-white">HOME</a>
+    <a href="#about" class="hover:text-white">ABOUT</a>
+    <a href="#project" class="hover:text-white">PROJECTS</a>
+    <a href="#contact" class="hover:text-white">CONTACT</a>
 
-    <div class="flex gap-4 ml-6">
-      <a href="mailto:josephhasugian91@gmail.com" target="_blank" class="hover:text-white">
-        <i class="fas fa-envelope"></i>
-      </a>
-      <a href="https://wa.me/6281396640915" target="_blank" class="hover:text-white">
-        <i class="fas fa-phone"></i>
-      </a>
-      <a href="https://instagram.com/josephasugian_" target="_blank" class="hover:scale-110 hover:text-white transition duration-300">
-        <i class="fab fa-instagram"></i>
-      </a>
-      <a href="https://www.linkedin.com/in/joseph-aloys-ratzinger-hasugian-b85250343" target="_blank" class="hover:text-white">
-        <i class="fab fa-linkedin"></i>
-      </a>
+    <div class="flex gap-3 ml-2">
+      <a href="mailto:josephhasugian91@gmail.com" target="_blank" class="hover:text-white"><i class="fas fa-envelope"></i></a>
+      <a href="https://wa.me/6281396640915" target="_blank" class="hover:text-white"><i class="fas fa-phone"></i></a>
+      <a href="https://instagram.com/josephasugian_" target="_blank" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/in/joseph-aloys-ratzinger-hasugian-b85250343" target="_blank" class="hover:text-white"><i class="fab fa-linkedin"></i></a>
     </div>
   </div>
 </div>
@@ -72,15 +70,16 @@
   <!-- Hero Section -->
   <div class="relative h-[60vh] w-full bg-[url('background.png')] bg-cover bg-center flex items-center justify-center">
     <div class="space-y-6 animate-fadeUp text-center px-4">
-      <h1 class="text-4xl md:text-6xl font-extrabold text-[goldenrod] typing-effect inline-block">
-        Welcome to this website!!!
-      </h1>
-      <h1 class="text-4xl md:text-6xl font-extrabold text-[goldenrod] opacity-0 animate-fadeIn [animation-delay:5s]">
-        I'm Joseph Hasugian
-      </h1>
-      <p class="text-base md:text-lg leading-relaxed text-[goldenrod] opacity-0 animate-fadeIn [animation-delay:7s] max-w-3xl mx-auto">
-        I invite you to explore my website to get a better understanding of my specialties and my experiences.
-      </p>
+    <h1 class="text-2xl sm:text-3xl md:text-5xl font-extrabold text-[goldenrod] typing-effect inline-block">
+      Welcome to this website!!!
+    </h1>
+
+    <h1 class="text-2xl sm:text-3xl md:text-5xl font-extrabold text-[goldenrod] opacity-0 animate-fadeIn [animation-delay:5s]">
+      I'm Joseph Hasugian
+    </h1>
+    <p class="text-sm sm:text-base md:text-lg leading-relaxed text-[goldenrod] opacity-0 animate-fadeIn [animation-delay:7s] max-w-3xl mx-auto">
+      I invite you to explore my website to get a better understanding of my specialties and my experiences.
+    </p>
     </div>
   </div>
 
