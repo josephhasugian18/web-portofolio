@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <label class="flex flex-col">Lebar:
             <input type="number" id="lebar" min="0" class="border rounded px-2 py-1" required>
           </label>
-          <p class="text-sm text-gray-600">Rumus: Panjang × Lebar</p>
+          <p class="text-sm text-gray-600">Luas: Panjang x Lebar</p>
         `;
       } else if (shape === "belahketupat") {
         fields = `
@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
           <label class="flex flex-col">Diameter 2:
             <input type="number" id="d2" min="0" class="border rounded px-2 py-1" required>
           </label>
-          <p class="text-sm text-gray-600">Rumus: (d1 × d2) / 2</p>
+          <p class="text-sm text-gray-600">Luas: (d1 x d2) / 2</p>
         `;
       } else if (shape === "segitiga") {
         fields = `
@@ -36,14 +36,14 @@ document.addEventListener("DOMContentLoaded", () => {
           <label class="flex flex-col">Tinggi:
             <input type="number" id="tinggi" min="0" class="border rounded px-2 py-1" required>
           </label>
-          <p class="text-sm text-gray-600">Rumus: (Alas × Tinggi) / 2</p>
+          <p class="text-sm text-gray-600">Luas: (Alas x Tinggi) / 2</p>
         `;
       } else if (shape === "lingkaran") {
         fields = `
           <label class="flex flex-col">Jari-jari:
             <input type="number" id="jari" min="0" class="border rounded px-2 py-1" required>
           </label>
-          <p class="text-sm text-gray-600">Rumus: π × r²</p>
+          <p class="text-sm text-gray-600">Luas: π x r²</p>
         `;
       }
       else if (shape === "jajargenjang") {
@@ -54,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <label class="flex flex-col">Tinggi:
         <input type="number" id="tinggi" min="0" class="border rounded px-2 py-1" required>
         </label>
-    <p class="text-sm text-gray-600">Rumus: Alas × Tinggi</p>
+    <p class="text-sm text-gray-600">Luas: Alas x Tinggi</p>
     `;
   }
 
